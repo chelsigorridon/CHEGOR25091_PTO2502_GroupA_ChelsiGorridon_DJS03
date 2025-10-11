@@ -23,6 +23,7 @@ The app demonstrates the use of React to create reusable, encapsulated custom el
 - Once you hover over the card it has a Purple box-shadow 
 - All data has been pulled via an API 
 - If API data is loading there is a loading animation circle that pops up 
+- If the data does not load an error message will pop up
 - Interactive and reusable components built with React.
   
 
@@ -44,9 +45,9 @@ The app demonstrates the use of React to create reusable, encapsulated custom el
 ## Tasks are displayed :
 
 - Click on local host from Vite http://localhost:5173/
-- The app wil have a loading icon showing that its pulling data from an API https://podcast-api.netlify.app/
+- The app will have a loading icon showing that its pulling data from an API https://podcast-api.netlify.app/
 - Podcast Cards in a grid format with an off purple backround colour. 
-- All the data should load withing the podcast Card. 
+- All the data should load within the podcast Card. 
 
 
 ## Hover over the podcast card :
@@ -57,7 +58,7 @@ The app demonstrates the use of React to create reusable, encapsulated custom el
 
 ---
 
-## Prerequisites - Make sure you have:
+## Pre-requisites - Make sure you have:
 
 - A modern web browser (Chrome, Firefox, Edge, etc.)
 - A code editor like VS Code
