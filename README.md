@@ -9,6 +9,12 @@ The app demonstrates the use of React to create reusable, encapsulated custom el
 
 ---
 
+## Link To Local Host:
+
+- http://localhost:5173/
+
+---
+
 ## Key Features:
 
 - Displays a responsive grid of podcast cards.
