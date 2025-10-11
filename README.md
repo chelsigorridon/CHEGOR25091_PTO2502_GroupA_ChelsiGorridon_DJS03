@@ -2,7 +2,7 @@
 
 ## What is the Podcast App? :
 
-TThe Podcast App is a web application that displays a variety of podcasts across different genres.
+The Podcast App is a web application that displays a variety of podcasts across different genres.
 On the landing page, all podcasts are presented as cards showing an image, title, genres, number of seasons, and updated date.
 
 The app demonstrates the use of React to create reusable, encapsulated custom elements.
