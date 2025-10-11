@@ -1,11 +1,14 @@
 import Header from "./components/Header.jsx";
-import PodcastList from "./components/cardComponent.jsx";
+import Grid from "./components/gridComponent.jsx";
+
+
 
 function App () {
   return (
     <div>
       <Header/>
-      <PodcastList/>
+     <Grid/>
+    
     </div>
   );
 }
