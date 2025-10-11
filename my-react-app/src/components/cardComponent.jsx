@@ -34,7 +34,7 @@ function PodcastList() {
             <strong>{podcast.title}</strong>
             <p>{podcast.description}</p>
             <img src={podcast.image} alt={podcast.title} width="100" />
-            <p>{podcast.genre} </p>
+            <p>{podcast.genres} </p>
             <p>{podcast.seasons}</p>
           </li>
         ))}
