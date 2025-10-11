@@ -1,46 +1,25 @@
-import { useState, useEffect } from "react";
-
-function PodcastList() {
-  const [podcasts, setUsers] = useState([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [hasError, setHasError] = useState(false);
-
-  useEffect(() => {
-    fetch("https://podcast-api.netlify.app/")
-      .then((res) => {
-        if (!res.ok) throw new Error("Network response failed");
-        return res.json();
-      })
-      .then((data) => {
-        setUsers(data);
-        setIsLoading(false);
-      })
-      .catch((error) => {
-        console.error("Fetch error:", error);
-        setHasError(true);
-        setIsLoading(false);
-      });
-  }, []);
-
-  
-  if (isLoading) return <p>Loading...</p>;
-  if (hasError) return <p>Something went wrong while fetching users.</p>;
-
+ function PodcastCard({ title, image, genres, seasons }) {
   return (
-    <div>
-      <ul>
-        {podcasts.map((podcast) => (
-          <li key={podcast.id}>
-            <strong>{podcast.title}</strong>
-            <p>{podcast.description}</p>
-            <img src={podcast.image} alt={podcast.title} width="100" />
-            <p>{podcast.genres} </p>
-            <p>{podcast.seasons}</p>
-          </li>
-        ))}
-      </ul>
+    <div
+      style={{
+        border: "1px solid #ddd",
+        borderRadius: "10px",
+        padding: "1rem",
+        backgroundColor: "#fff",
+        boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
+        fontFamily: "Arial, sans-serif",
+      }}
+    >
+      <img
+        src={image}
+        alt={title}
+        style={{ width: "100%", borderRadius: "8px" }}
+      />
+      <h3>{title}</h3>
+      <p><strong>Genres:</strong> {genres?.join(", ")}</p>
+      <p><strong>Seasons:</strong> {seasons}</p>
     </div>
   );
 }
 
-export default PodcastList;
+export default PodcastCard
