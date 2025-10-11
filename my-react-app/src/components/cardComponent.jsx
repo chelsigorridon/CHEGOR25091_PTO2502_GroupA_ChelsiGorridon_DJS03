@@ -1,5 +1,29 @@
  import {DateUtility} from "../utils/dateFormat.js"
  
+/**
+ * PodcastCard component displays an individual podcast's details,
+ * including image, title, genres, seasons, and last updated date.
+ *
+ * @component
+ * @param {Object} props - The properties passed to the component.
+ * @param {string} props.title - The title of the podcast.
+ * @param {string} props.image - The image URL of the podcast cover.
+ * @param {string[]} props.genres - An array of genre names for the podcast.
+ * @param {number} props.seasons - The total number of seasons the podcast has.
+ * @param {string} props.updated - The date when the podcast was last updated.
+ *
+ * @example
+ * return (
+ *   <PodcastCard
+ *     title="Tech Talks"
+ *     image="https://example.com/cover.jpg"
+ *     genres={["Technology", "Innovation"]}
+ *     seasons={3}
+ *     updated="2025-09-15"
+ *   />
+ * )
+ */
+
  function PodcastCard({ title, image, genres, seasons, updated }) {
   return (
     <div className="card">

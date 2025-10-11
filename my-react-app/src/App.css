@@ -1,20 +1,49 @@
+/* ---------------------------------------------------
+   Import Google Font: Bitcount Prop Single Ink
+   Used for the app header to give a modern, unique look
+----------------------------------------------------- */
 
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink&display=swap');
+
+
+/* ---------------------------------------------------
+   HEADER STYLING
+   Styles the main header of the app
+----------------------------------------------------- */
+
+.App-header {
+   font-family: 'Bitcount Prop Single Ink', sans-serif;
+   padding: "1rem";
+   text-align: left;
+   font-size: larger;
+}
+
+
+/* ---------------------------------------------------
+   LOADING SYMBOL STYLING
+   Creates a circular spinning loader animation
+----------------------------------------------------- */
 
 .Loading-Symbol{
   height: 6em;
   padding: 1.5em;
-  color: #060b60;
+  color: #300660;
   width: 80px;
   height: 80px;
   border-radius: 50%; 
    border: 8px solid #dbe3ff;    
-  border-top: 8px solid #060b60;
+  border-top: 8px solid #250660;
   animation: spin 2s linear infinite;
   margin: 2rem auto;
   text-align: center;
   transition: filter 300ms;
   animation: Loading-Symbol 2s linear infinite;
 }
+
+/* ---------------------------------------------------
+   LOADING ANIMATION
+   Rotates the loader 360° continuously
+----------------------------------------------------- */
 
 @keyframes Loading-Symbol {
   from {
@@ -39,7 +68,7 @@
 
 .card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.2); 
+  box-shadow: 0 8px 20px rgb(87, 65, 108); 
   cursor: pointer; 
 }
 

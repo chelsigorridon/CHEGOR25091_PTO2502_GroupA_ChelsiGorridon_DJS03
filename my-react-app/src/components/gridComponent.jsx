@@ -1,11 +1,42 @@
 import { useState, useEffect } from "react";
 import PodcastCard from "./CardComponent.jsx";
 
+
+/**
+ * Grid component that fetches podcast data from an API
+ * and displays it in a responsive grid layout.
+ * 
+ * @component
+ * @example
+ * return (
+ *   <Grid />
+ * )
+ */
+
+
  function Grid() {
   const [podcasts, setPodcasts] = useState([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [hasError, setHasError] = useState(false);
+   /** 
+   * Array of podcast objects fetched from the API.
+   * @type {Array<Object>}
+   */
 
+  const [isLoading, setIsLoading] = useState(true);
+  /**
+   * Indicates whether the data is currently being loaded.
+   * @type {boolean}
+   */
+
+  const [hasError, setHasError] = useState(false);
+    /**
+   * Indicates whether there was an error fetching the data.
+   * @type {boolean}
+   */
+
+     /**
+   * Fetch podcasts from the API once when the component mounts.
+   */
+   
   useEffect(() => {
     fetch("https://podcast-api.netlify.app/")
       .then((res) => {
@@ -33,6 +64,7 @@ import PodcastCard from "./CardComponent.jsx";
         gridTemplateColumns: "repeat(auto-fill, minmax(250px, 1fr))",
         gap: "20px",
         padding: "20px",
+        backgroundColor: "#f2eaf9ff",
       }}
     >
       {podcasts.map((podcast) => (
@@ -42,6 +74,7 @@ import PodcastCard from "./CardComponent.jsx";
           image={podcast.image}
           genres={podcast.genres}
           seasons={podcast.seasons}
+          updated={podcast.updated} 
         />
       ))}
     </div>

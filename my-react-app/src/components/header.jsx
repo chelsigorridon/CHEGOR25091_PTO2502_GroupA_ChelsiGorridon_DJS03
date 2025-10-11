@@ -1,12 +1,25 @@
 
+/**
+ * Header component displays the main title of the Podcast App.
+ * 
+ * This component serves as the top section of the application UI,
+ * introducing the app's name and maintaining consistent styling.
+ *
+ * @component
+ *
+ * @example
+ * return (
+ *   <Header />
+ * )
+ */
+
  function Header () {
   return (
-    <header
+    <header className="App-header"
       style={{
         padding: "1rem",
-        color: "black",
         textAlign: "left",
-        fontFamily: "Arial, sans-serif",
+        textSizeAdjust: "auto",
       }}
     >
       <h1>PODCAST APP</h1>
